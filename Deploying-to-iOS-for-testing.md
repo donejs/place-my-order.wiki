@@ -6,9 +6,9 @@ Once you've become a member you can deploy your DoneJS application to iOS by fol
 
 1. Download the latest release from [our release page](https://github.com/donejs/place-my-order/releases). Download the link labeled **Source code**. If you have been building the application yourself following the guide you can use that as well.
 
-2. Run `npm install` to install all development dependencies and then run `donejs build cordova` to build the Cordova iOS app.
+2. Install all dependencies needed for the project and run a build to create the iOS app.
 
-    ```
+    ```shell
     npm install
     donejs build cordova
     ```
